@@ -1,1 +1,2 @@
 This is my first Git activity
+Added more notes in the dev branch.
